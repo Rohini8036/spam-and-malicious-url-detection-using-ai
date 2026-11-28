@@ -134,6 +134,23 @@ st.markdown("""
     .stTextArea textarea::placeholder {
         color: #777777 !important;
     }
+    /* Make sidebar text darker and clearer */
+[data-testid="stSidebar"] {
+    color: #000000 !important;
+}
+
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+}
+
+/* Make horizontal lines visible */
+[data-testid="stSidebar"] hr {
+    border-color: #FFFFFF !important;
+    border-width: 2px !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
